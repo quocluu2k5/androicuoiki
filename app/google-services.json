@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "131217627134",
+    "firebase_url": "https://vuikhoenauan-c6ecd-default-rtdb.firebaseio.com",
+    "project_id": "vuikhoenauan-c6ecd",
+    "storage_bucket": "vuikhoenauan-c6ecd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131217627134:android:b9764bdb2d5eec746e92af",
+        "android_client_info": {
+          "package_name": "com.gk.vuikhoenauan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuRfK4ZftR7bNj08bJHyjHuThf_ICqtmA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
